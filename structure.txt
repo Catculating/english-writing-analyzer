@@ -1,0 +1,29 @@
+                Input Text
+                     │
+                     ▼
+              spaCy Preprocessing
+                     │
+       ┌─────────────┴─────────────┐
+       ▼                           ▼
+   Spell Check               Grammar Detection
+                                   │
+                                   ▼
+                        Grammar Correction (T5)
+                                   │
+                                   ▼
+         Vocabulary + Style + Structure Analysis
+                                   │
+                                   ▼
+              Fluency Model (GPT-2 Perplexity)
+                                   │
+                                   ▼
+           Readability Metrics (textstat)
+                                   │
+                                   ▼
+              Lexical Diversity Metrics
+                                   │
+                                   ▼
+                  Summary Generator
+                                   │
+                                   ▼
+                          Final Report
